@@ -1,0 +1,5 @@
+{
+  "name": "MERN Stack Inventory Tracker",
+  "description": "A complete and fully functional Inventory Tracker web application. This frontend is built with React and Tailwind CSS, simulating a full MERN stack experience with CRUD operations (Create, Read, Update, Delete) on a local dataset.",
+  "requestFramePermissions": []
+}
